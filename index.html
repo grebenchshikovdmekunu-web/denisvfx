@@ -15,10 +15,25 @@
   <nav class="nav" id="nav">
     <a href="#" class="nav__logo">DEN LAMP</a>
     <div class="nav__links">
-      <a href="#work">Работы</a>
+      <a href="#horizontal">Горизонтальные</a>
+      <a href="#vertical">Вертикальные</a>
+      <a href="#motion">Моушн</a>
+      <a href="#about">Обо мне</a>
       <a href="#contact" class="nav__cta">Связаться</a>
     </div>
+    <button class="nav__burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#horizontal" class="mobile-menu__link">Горизонтальные</a>
+    <a href="#vertical" class="mobile-menu__link">Вертикальные</a>
+    <a href="#motion" class="mobile-menu__link">Моушн</a>
+    <a href="#about" class="mobile-menu__link">Обо мне</a>
+    <a href="#contact" class="mobile-menu__link mobile-menu__link--accent">Связаться</a>
+  </div>
 
   <!-- HERO -->
   <section class="hero">
@@ -31,7 +46,7 @@
       </h1>
       <p class="hero__sub">Монтаж, который цепляет.<br>Видео, которое работает.</p>
       <div class="hero__actions">
-        <a href="#work" class="btn btn--primary">Смотреть работы</a>
+        <a href="#horizontal" class="btn btn--primary">Смотреть работы</a>
         <a href="#contact" class="btn btn--ghost">Написать мне</a>
       </div>
     </div>
@@ -41,57 +56,95 @@
     </div>
   </section>
 
-  <!-- WORK -->
-  <section class="work" id="work">
-    <div class="work__header">
-      <h2 class="section-title">Мои работы</h2>
-      <p class="section-sub">Проекты для блогеров, брендов и медиа</p>
+  <!-- ==================== HORIZONTAL ==================== -->
+  <section class="work-section" id="horizontal">
+    <div class="section-header">
+      <div class="section-header__left">
+        <span class="section-badge">16 : 9</span>
+        <h2 class="section-title">Горизонтальные</h2>
+      </div>
+      <p class="section-sub">Ролики для YouTube и соцсетей</p>
     </div>
-
-    <div class="videos-grid">
-
+    <div class="grid grid--horizontal">
       <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/8QXPZFX2u3bQPNNHWedbp9" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/4gC6ND4ETRMrZo2w4pY4iW" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/8FAB6BNRpqZxfhqE37gnUc" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/wXF3HorPUXyKxmHCnYdejg" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/eRTwJATgLRFwsKwzfLo8im" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
-          <iframe src="https://kinescope.io/embed/fF5GCxgpNa3NPFZBfJv2Ks" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
-        </div>
-      </div>
-
-      <div class="video-card">
-        <div class="video-wrap video-wrap--square">
+        <div class="video-wrap video-wrap--16x9">
           <iframe src="https://kinescope.io/embed/bRhYw9jzu8NTxs6G88uXfv" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
         </div>
       </div>
+      <div class="video-card">
+        <div class="video-wrap video-wrap--16x9">
+          <iframe src="https://kinescope.io/embed/wXF3HorPUXyKxmHCnYdejg" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- ==================== VERTICAL ==================== -->
+  <section class="work-section" id="vertical">
+    <div class="section-header">
+      <div class="section-header__left">
+        <span class="section-badge">9 : 16</span>
+        <h2 class="section-title">Вертикальные</h2>
+      </div>
+      <p class="section-sub">Shorts, Reels, TikTok</p>
+    </div>
+    <div class="grid grid--vertical">
+      <div class="video-card">
+        <div class="video-wrap video-wrap--9x16">
+          <iframe src="https://kinescope.io/embed/4gC6ND4ETRMrZo2w4pY4iW" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap video-wrap--9x16">
+          <iframe src="https://kinescope.io/embed/8FAB6BNRpqZxfhqE37gnUc" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MOTION ==================== -->
+  <section class="work-section" id="motion">
+    <div class="section-header">
+      <div class="section-header__left">
+        <span class="section-badge">Motion</span>
+        <h2 class="section-title">Моушн</h2>
+      </div>
+      <p class="section-sub">Анимация и моушн-дизайн</p>
+    </div>
+    <div class="grid grid--horizontal">
+      <div class="video-card">
+        <div class="video-wrap video-wrap--16x9">
+          <iframe src="https://kinescope.io/embed/eRTwJATgLRFwsKwzfLo8im" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+      <div class="video-card">
+        <div class="video-wrap video-wrap--16x9">
+          <iframe src="https://kinescope.io/embed/fF5GCxgpNa3NPFZBfJv2Ks" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="work-section" id="about">
+    <div class="section-header">
+      <div class="section-header__left">
+        <span class="section-badge">About</span>
+        <h2 class="section-title">Обо мне</h2>
+      </div>
+      <p class="section-sub">Кто я и как работаю</p>
+    </div>
+    <div class="about-layout">
+      <div class="video-card about-video">
+        <div class="video-wrap video-wrap--16x9">
+          <iframe src="https://kinescope.io/embed/8QXPZFX2u3bQPNNHWedbp9" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media; gyroscope; accelerometer; clipboard-write;"></iframe>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>Привет, меня зовут Денис. Я монтажёр с опытом в создании видео для YouTube, Instagram и других платформ.</p>
+        <p>Работаю с горизонтальными роликами, вертикальными короткими форматами и моушн-дизайном. Люблю чистый монтаж, динамику и внимание к деталям.</p>
+        <a href="#contact" class="btn btn--primary" style="margin-top:1.8rem;display:inline-flex;">Обсудить проект</a>
+      </div>
     </div>
   </section>
 
